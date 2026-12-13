@@ -1,18 +1,19 @@
-
-# MK FITGO AI Coach – Official Policies
-
-Welcome to the official policy website of MK FITGO AI Coach.
-
-## Privacy Policy
-
-[Read our Privacy Policy](privacy-policy)
-
-## Terms of Service
-
-Coming soon.
-
-## User Data Deletion
-
-Instructions coming soon.
-
-**Contact:** ifbbmadhankumar@gmail.com
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MK FITGO AI Coach – Official Policies</title>
+</head>
+<body>
+  <h1>MK FITGO AI Coach – Official Policies</h1>
+  <p>Official policies for MK FITGO AI Coach.</p>
+  <h2>Privacy Policy</h2>
+  <p><a href="privacy-policy">Read our Privacy Policy</a></p>
+  <h2>Terms of Service</h2>
+  <p>Coming soon.</p>
+  <h2>User Data Deletion</h2>
+  <p>Coming soon.</p>
+  <p>Contact: ifbbmadhankumar@gmail.com</p>
+</body>
+</html>
